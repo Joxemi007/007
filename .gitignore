@@ -1,0 +1,11 @@
+# Temporales
+chats_temp/
+*.tmp
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# PowerShell
+Microsoft.PowerShell_profile.ps1
